@@ -1,0 +1,4 @@
+movie_reccomendation_model.joblib
+*.joblib
+.vscode/
+__pycache__/

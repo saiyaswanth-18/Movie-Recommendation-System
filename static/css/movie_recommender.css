@@ -1,0 +1,99 @@
+body {
+    background-color: rgb(41, 41, 49);
+    display: flex;
+    flex-direction: column;
+    height:90vh;
+}
+
+#title {
+    text-align: center;
+    color: rgb(78, 147, 232);
+    font-size: 55px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#search_movie {
+    padding: 10px;
+    outline: none;
+    border-radius: 20px;
+    border: none;
+    width: 600px;
+    align-self: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+}
+#movies_box {
+    margin-top: 30px;
+    width: 90%;
+    max-width: 1300px;
+    height:700px;             
+    align-self: center;
+    overflow-y: auto;          
+    padding: 20px;
+    background-color: #1f1f2b;
+    border-radius: 15px;
+    scrollbar-width:none;
+}
+
+#movie_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    
+}
+.card {
+    height: 310px;
+    background: #2a2a38;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit:fill;
+    border-radius: 10px;
+}
+
+.card p {
+    text-align: center;
+    margin-top: 8px;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+}
+
+.card {
+    position: relative;
+    height: 310px;
+    background: #2a2a38;
+    border-radius: 12px;
+    padding: 10px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.card .overlay {
+    position: absolute;
+    inset:0;
+    background: rgba(6, 6, 6, 0.3); 
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    font-weight:900;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.card:hover .overlay {
+    opacity: 1;
+    transition-duration: 0.5s;
+}
+
